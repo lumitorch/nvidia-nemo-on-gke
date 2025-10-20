@@ -1,0 +1,24 @@
+config:
+  # GCP Project Configuration
+  project_id: "<GCP Project ID>"
+  
+  # GCP Region and Zone
+  gcp:region: "us-central1"
+  zone: "us-central1-a"  # Optional: leave empty for regional cluster
+  
+  # Cluster Configuration
+  cluster_prefix: "gke-nemo-dev"
+  gke_version: ""  # Optional: leave empty to use latest stable version
+  
+  # GPU Node Pool Configuration
+  node_count: 2  # Number of A3 GPU nodes
+  node_type: "a3-highgpu-8g"  # A3 machine type with 8x H100 GPUs
+  
+  # Default Node Pool Configuration
+  nodepool_default_count: 1
+  nodepool_default_type: "e2-standard-4"
+  
+  # Optional: Use existing network (leave commented to create new)
+  # existing_network:
+  #   network_name: "existing-vpc-name"
+  #   subnetwork_name: "existing-subnet-name"

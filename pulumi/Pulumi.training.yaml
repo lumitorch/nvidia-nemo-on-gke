@@ -1,0 +1,18 @@
+config:
+  # GCP Project Configuration
+  project_id: "<GCP Project ID>"
+  
+  # Cluster Information (from cluster setup stage)
+  cluster_name: "gke-nemo-dev"
+  cluster_location: "us-central1-a"
+  
+  # Training Configuration
+  training_image: "nvcr.io/nvidia/nemo:25.02"  # NVIDIA NeMo Framework image
+  kueue_name: "a3-queue"  # LocalQueue name for job submission
+  total_gpus: 16  # Total GPUs to use for training
+  
+  # User identifier for job naming
+  user: "nemo-user"
+  
+  # Path to Helm chart (relative to Pulumi project)
+  helm_chart_path: "../infra/4-training/nemo-example"

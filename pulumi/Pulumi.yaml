@@ -1,0 +1,13 @@
+name: nvidia-nemo-gke
+description: NVIDIA NeMo on GKE - Pulumi Migration
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: gcp-python
+packages:
+  kueue-component: git://github.com/lumitorch/kueue@1.0.8
