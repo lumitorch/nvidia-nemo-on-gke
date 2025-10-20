@@ -1,0 +1,6 @@
+{
+  "resource": true,
+  "name": "kueue-component",
+  "version": "1.0.8",
+  "server": "git://github.com/lumitorch/kueue"
+}

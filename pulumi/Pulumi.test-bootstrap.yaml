@@ -1,0 +1,4 @@
+config:
+  nvidia-nemo-gke:project_id: test-project-12345
+  gcp:region: us-central1
+  nvidia-nemo-gke:state_bucket_name: test-pulumi-state-bucket

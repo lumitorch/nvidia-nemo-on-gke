@@ -1,0 +1,19 @@
+config:
+  # GCP Project Configuration
+  project_id: "<GCP Project ID>"
+  
+  # GCP Region
+  gcp:region: "us-central1"
+  
+  # Cluster Information (from cluster setup stage)
+  cluster_name: "gke-nemo-dev"
+  cluster_location: "us-central1-a"
+  
+  # Kueue Configuration
+  kueue_version: "v0.13.4"
+  gpu_flavor: "a100"  # GPU type for resource management
+  total_gpus: 16  # Total GPUs in cluster (2 nodes × 8 GPUs)
+  
+  # Filestore Storage Configuration
+  storage_tier: "BASIC_HDD"  # Options: BASIC_HDD, BASIC_SSD, ENTERPRISE
+  storage_size: "1Ti"  # Size of Filestore instance

@@ -1,0 +1,17 @@
+config:
+  # GCP Project Configuration
+  project_id: "<GCP Project ID>"
+  
+  # GCP Region
+  gcp:region: "us-central1"
+  
+  # State Bucket Configuration
+  state_bucket_name: "<unique-bucket-name-for-pulumi-state>"
+  state_bucket_location: "us-central1"
+  
+  # Deletion Protection
+  deletion_protection: "true"
+  
+  # Additional GCP services to enable (optional)
+  # additional_services:
+  #   - "aiplatform.googleapis.com"
